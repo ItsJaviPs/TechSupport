@@ -1,0 +1,5 @@
+<resources>
+    <style name="Base.Theme.TechSupport" parent="Theme.Material3.DayNight.NoActionBar" />
+
+    <style name="Theme.TechSupport" parent="Base.Theme.TechSupport" />
+</resources>

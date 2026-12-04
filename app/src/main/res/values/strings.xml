@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">TechSupport</string>
+    <string name="subtitulo_principal">Incidencias técnicas registradas</string>
+    <string name="titulo_detalle">Detalle de la incidencia</string>
+    <string name="titulo_nueva">Nueva incidencia</string>
+    <string name="menu_nueva_incidencia">Nueva incidencia</string>
+
+    <string name="descripcion_imagen">Imagen de la incidencia</string>
+    <string name="estado_pendiente">Pendiente</string>
+    <string name="estado_resuelta">Resuelta</string>
+    <string name="fecha_hora_lista">%1$s · %2$s</string>
+
+    <string name="detalle_equipo_aula">Equipo / Aula: %1$s</string>
+    <string name="detalle_fecha">Fecha: %1$s</string>
+    <string name="detalle_hora">Hora: %1$s</string>
+    <string name="boton_marcar_resuelta">Marcar como resuelta</string>
+    <string name="boton_marcar_pendiente">Marcar como pendiente</string>
+
+    <string name="hint_titulo">Título de la incidencia</string>
+    <string name="hint_equipo_aula">Equipo o aula</string>
+    <string name="etiqueta_tipo">Tipo de incidencia</string>
+    <string name="hint_descripcion">Descripción</string>
+    <string name="boton_fecha">Fecha: %1$s</string>
+    <string name="boton_hora">Hora: %1$s</string>
+    <string name="boton_guardar">Guardar incidencia</string>
+
+    <string name="error_titulo">Introduce el título</string>
+    <string name="error_equipo_aula">Introduce el equipo o aula</string>
+    <string name="error_descripcion">Introduce la descripción</string>
+    <string name="error_imagen">Selecciona el tipo de incidencia</string>
+    <string name="toast_incidencia_guardada">Incidencia guardada</string>
+
+    <string name="tipo_software">Software (Windows, macOS o Linux)</string>
+    <string name="tipo_conexion">Conexión / Wi-Fi</string>
+    <string name="tipo_periferico">Periférico (ratón, teclado…)</string>
+    <string name="tipo_impresora">Impresora</string>
+    <string name="tipo_pantalla_digital">Pantalla / pizarra digital</string>
+    <string name="tipo_monitor">Monitor sin imagen</string>
+    <string name="tipo_proyector">Proyector</string>
+</resources>
